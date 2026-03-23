@@ -13,7 +13,7 @@ class Stew implements Order{
     @Override
     public String getDiscription(){
         
-        return "Nord Strew";
+        return "Нордское рагу";
         
     }
 

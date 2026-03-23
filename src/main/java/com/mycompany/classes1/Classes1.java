@@ -4,13 +4,20 @@
 
 package com.mycompany.classes1;
 
-/**
- *
- * @author Professional
- */
+import javax.swing.SwingUtilities;
+import javax.swing.UIManager;
+
+
 public class Classes1 {
 
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        SwingUtilities.invokeLater(() -> {
+            try {
+                UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
+            } catch (Exception e) {
+                e.printStackTrace();
+            }
+            new OrderApp().setVisible(true);
+        });
     }
 }
