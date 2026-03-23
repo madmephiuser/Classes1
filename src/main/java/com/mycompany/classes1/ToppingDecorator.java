@@ -9,6 +9,7 @@ package com.mycompany.classes1;
  * @author Professional
  */
 abstract class ToppingDecorator implements Order {
+    
     protected Order decoratedOrder;
     
     public ToppingDecorator(Order order) {
