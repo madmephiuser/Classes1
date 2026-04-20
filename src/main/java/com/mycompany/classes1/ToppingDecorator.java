@@ -9,14 +9,13 @@ package com.mycompany.classes1;
  * @author Professional
  */
 abstract class ToppingDecorator implements Order {
-    
-    protected Order decoratedOrder;
-    
+    private Order decoratedOrder;
+   
     public ToppingDecorator(Order order) {
         this.decoratedOrder = order;
     }
     
-    public String getDescription() {
+    public String getDiscription() {
         return decoratedOrder.getDiscription();
     }
     

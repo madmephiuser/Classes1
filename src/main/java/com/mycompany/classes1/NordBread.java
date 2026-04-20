@@ -16,7 +16,7 @@ class NordBread extends ToppingDecorator {
     
     @Override
     public String getDiscription() {
-        return super.getDescription() + " + Нордская лепешка";
+        return super.getDiscription() + " + Нордская лепешка";
     }
     
     @Override

@@ -16,7 +16,7 @@ class FireSauce extends ToppingDecorator {
     
     @Override
     public String getDiscription() {
-        return super.getDescription() + " + Огненный соус";
+        return super.getDiscription() + " + Огненный соус";
     }
     
     @Override

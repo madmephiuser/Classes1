@@ -16,12 +16,11 @@ class SnowBerries extends ToppingDecorator {
     
     @Override
     public String getDiscription() {
-        return super.getDescription() + " + Снежные ягоды";
+        return super.getDiscription() + " + Снежные ягоды";
     }
     
     @Override
     public double getCost() {
         return super.getCost() + 5.0;
     }
-    
 }

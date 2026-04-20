@@ -16,7 +16,7 @@ class Stew implements Order{
         return "Нордское рагу";
         
     }
-
+    
     @Override
     public double getCost() {
         return 50.0;

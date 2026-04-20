@@ -16,13 +16,12 @@ class DoubleDeerMeat extends ToppingDecorator {
     
     @Override
     public String getDiscription() {
-        return super.getDescription() + " + Двойная порция оленины";
+        return super.getDiscription() + " + Двойная порция оленины";
     }
     
     @Override
     public double getCost() {
         return super.getCost() + 20.0;
     }
-
 }
 
